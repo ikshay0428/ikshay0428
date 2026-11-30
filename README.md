@@ -1,7 +1,7 @@
 
 # Hi, I'm Isabella Shay! 👋
 
-![Profile Banner](https://capsule-render.vercel.app/api?type=transparent&height=65&text=Design%20with%20Purpose&fontSize=30&fontColor=C38E9F)
+<img src="design-with-purpose.png" alt="Design with Purpose" width="310">
 
 ### UX Design | Front-End Development
 
