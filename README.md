@@ -44,6 +44,7 @@ I'm passionate about combining creativity and technology to create intuitive, ac
 ## 💌 Let's Connect
 
 [Explore My Portfolio](https://isabella-shay.framer.website/)
+[LinkedIn](https://www.linkedin.com/in/isabella-shay)
 
 ---
 
